@@ -1,0 +1,1 @@
+Firmware and software versions used for all hardware on the Swordfish vehicle.
